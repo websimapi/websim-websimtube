@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSimTube</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+<body>
+    <header class="header">
+        <div class="left-section">
+            <i class="material-icons">menu</i>
+            <img class="logo" src="logo.png" alt="Logo">
+            <span class="logo-text">WebSimTube</span>
+        </div>
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-button">
+                <i class="material-icons">search</i>
+            </button>
+        </div>
+        <div class="right-section">
+            <i class="material-icons">video_call</i>
+            <i class="material-icons">apps</i>
+            <i class="material-icons">notifications</i>
+            <i class="material-icons">account_circle</i>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <div class="sidebar-link active">
+            <i class="material-icons">home</i>
+            <span>Home</span>
+        </div>
+        <div class="sidebar-link">
+            <i class="material-icons">explore</i>
+            <span>Explore</span>
+        </div>
+        <div class="sidebar-link">
+            <i class="material-icons">subscriptions</i>
+            <span>Subscriptions</span>
+        </div>
+        <hr>
+        <div class="sidebar-link">
+            <i class="material-icons">video_library</i>
+            <span>Library</span>
+        </div>
+        <div class="sidebar-link">
+            <i class="material-icons">history</i>
+            <span>History</span>
+        </div>
+    </nav>
+
+    <main class="video-grid">
+        <!-- Videos will be dynamically inserted here by app.js -->
+    </main>
+
+    <script src="app.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
