@@ -88,5 +88,18 @@ function renderVideos() {
     `).join('');
 }
 
-document.addEventListener('DOMContentLoaded', renderVideos);
+function handleMobileNav() {
+    const menuIcon = document.querySelector('.left-section .material-icons');
+    const sidebar = document.querySelector('.sidebar');
 
+    if (menuIcon && sidebar) {
+        menuIcon.addEventListener('click', () => {
+            sidebar.classList.toggle('visible');
+        });
+    }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    renderVideos();
+    handleMobileNav();
+});
